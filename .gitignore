@@ -1,0 +1,11 @@
+cat <<EOF > .gitignore
+# Dependencies & Environments
+node_modules/
+venv/
+.env
+
+# OS & Editor files
+.DS_Store
+.vscode/
+*.log
+EOF
