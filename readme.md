@@ -18,9 +18,12 @@ A lightweight Node.js (Express) REST API built to demonstrate a structured Git b
 
 Branch Overview
 
-• main: Production-ready code. Direct pushes are restricted; updates arrive strictly via Pull Requests from dev. Every merge into main corresponds to a versioned release tag.
-• dev: Integration and staging branch. Features are merged here first for testing and verification before promotion to main.
-• feature/*: Short-lived branches created from dev for individual features or bug fixes (e.g., feature/initial-setup).
+• main: 
+Production-ready code. Direct pushes are restricted; updates arrive strictly via Pull Requests from dev. Every merge into main corresponds to a versioned release tag.
+• dev: 
+Integration and staging branch. Features are merged here first for testing and verification before promotion to main.
+• feature/*: 
+Short-lived branches created from dev for individual features or bug fixes (e.g., feature/initial-setup).
 ---
 
 Merge feature/* → dev (Pull Request #1)
@@ -45,9 +48,12 @@ Once dev is verified and ready for release:
 Versioning & Release Tagging
 
 This project follows Semantic Versioning (SemVer): vMAJOR.MINOR.PATCH
-• MAJOR: Breaking API changes.
-• MINOR: Backward-compatible new features (e.g., adding /health).
-• PATCH: Backward-compatible bug fixes and documentation updates.
+• MAJOR: 
+Breaking API changes.
+• MINOR: 
+Backward-compatible new features (e.g., adding /health).
+• PATCH: 
+Backward-compatible bug fixes and documentation updates.
 ---
 
 ## Prerequisites
