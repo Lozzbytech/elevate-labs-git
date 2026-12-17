@@ -1,0 +1,13 @@
+{
+  "name": "repo-workflow-demo",
+  "version": "1.0.0",
+  "description": "Simple Express API for Git workflow demo",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
+EOF
